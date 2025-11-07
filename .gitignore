@@ -1,0 +1,24 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA (in addition to .idea/.gitignore)
+*.iml
+out/
+
+# macOS
+.DS_Store
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package files (shouldn't be in source control)
+*.jar
+*.war
+*.ear
+
+# Test results and reports
+TEST-*.xml
+test-output/

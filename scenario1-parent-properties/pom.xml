@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.example.tests</groupId>
+        <artifactId>maven-java-version-comprehensive-tests</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>scenario1-parent-properties</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Scenario 1: Parent Properties (maven.compiler.release=17)</name>
+    <description>Inherits maven.compiler.release=17 from parent properties</description>
+
+    <!-- No Java version config here - inherits from parent -->
+</project>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="scenario1-parent-properties" />
+        <module name="scenario7-java-version-property" />
+        <module name="scenario9-no-config" />
+        <module name="scenario2-plugin-release" />
+        <module name="scenario4-child-override" />
+        <module name="scenario3-plugin-source-target" />
+        <module name="scenario6-plugin-management" />
+        <module name="scenario5-profile-jdk" />
+        <module name="scenario8-toolchains" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

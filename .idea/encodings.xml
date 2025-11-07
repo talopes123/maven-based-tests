@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/scenario1-parent-properties/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario1-parent-properties/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario2-plugin-release/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario2-plugin-release/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario3-plugin-source-target/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario3-plugin-source-target/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario4-child-override/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario4-child-override/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario5-profile-jdk/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario5-profile-jdk/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario6-plugin-management/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario6-plugin-management/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario7-java-version-property/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario7-java-version-property/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario8-toolchains/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario8-toolchains/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario9-no-config/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/scenario9-no-config/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

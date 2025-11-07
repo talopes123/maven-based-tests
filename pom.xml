@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example.tests</groupId>
+    <artifactId>maven-java-version-comprehensive-tests</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>Comprehensive Maven Java Version Import Tests</name>
+    <description>Complete test suite for verifying IntelliJ IDEA imports Maven Java versions correctly</description>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- Scenario 1: Parent properties with maven.compiler.release -->
+        <maven.compiler.release>17</maven.compiler.release>
+        <!-- Scenario 7: java.version property -->
+        <java.version>17</java.version>
+    </properties>
+
+    <modules>
+        <module>scenario1-parent-properties</module>
+        <module>scenario2-plugin-release</module>
+        <module>scenario3-plugin-source-target</module>
+        <module>scenario4-child-override</module>
+        <module>scenario5-profile-jdk</module>
+        <module>scenario6-plugin-management</module>
+        <module>scenario7-java-version-property</module>
+        <module>scenario8-no-config</module>
+    </modules>
+
+    <build>
+        <!-- Scenario 6: pluginManagement for inheritance -->
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>3.13.0</version>
+                    <configuration>
+                        <release>${maven.compiler.release}</release>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+
+    <profiles>
+        <!-- Scenario 5: Profile activated by JDK -->
+        <profile>
+            <id>java21-profile</id>
+            <activation>
+                <jdk>21</jdk>
+            </activation>
+            <properties>
+                <maven.compiler.release>21</maven.compiler.release>
+            </properties>
+        </profile>
+    </profiles>
+</project>
